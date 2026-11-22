@@ -1,0 +1,30 @@
+{
+  "applications": {
+    "rows": 360,
+    "sha256": "82e0b72283bc661eb649c75f9fe44ab0f08d18bc182144ca43841974c02ceb20"
+  },
+  "offers": {
+    "rows": 1080,
+    "sha256": "19496ffa835852440489f5b6a5aadf5e16aa145240919ee65ff0b8a4ce885b6d"
+  },
+  "enrollments": {
+    "rows": 374,
+    "sha256": "70d0869649f277cc9964d5df052eb44bc7df617eb217af43c3e259f478077d92"
+  },
+  "job_checks": {
+    "rows": 289,
+    "sha256": "299688bee9e3e57635f204cbe89ca9b9636f7b79f6da1656817e88c1b3b7bc5f"
+  },
+  "markets": {
+    "rows": 72,
+    "sha256": "c637fc46d07966c9f5044141849a37f589cf790c9c1d0b3e8781d0812c1afdb6"
+  },
+  "policy": {
+    "rows": 1,
+    "sha256": "fb0e01292cece0b620bcb803f8ebca4ebe9c4daff08a9558b52b49ad1a7e79ac"
+  },
+  "procurement": {
+    "rows": 4,
+    "sha256": "4d7c2b0e149c720d09faee55e992a47889713af5fcd2dcfeb8a944eece0812df"
+  }
+}

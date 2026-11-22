@@ -1,0 +1,4 @@
+{"id":"K1","region":"east","program":"coach","min_size":10,"seats":17,"mentor":"AZ","days":[925,926],"state":"candidate"}
+{"id":"K2","region":"west","program":"placement","min_size":8,"seats":14,"mentor":"AZ","days":[924,925],"state":"candidate"}
+{"id":"K3","region":"central","program":"operator","min_size":9,"seats":12,"mentor":"GU","days":[924,925],"state":"accepted"}
+{"id":"K4","region":"east","program":"placement","min_size":6,"seats":11,"mentor":"GU","days":[925,926],"state":"candidate"}
