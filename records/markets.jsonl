@@ -70,3 +70,12 @@
 {"id":"M8-central-coach","cohort":8,"region":"central","job":"coach","positions":12,"known":803}
 {"id":"M8-central-operator","cohort":8,"region":"central","job":"operator","positions":7,"known":803}
 {"id":"M8-central-placement","cohort":8,"region":"central","job":"placement","positions":14,"known":803}
+{"id":"M9-east-coach","cohort":9,"region":"east","job":"coach","positions":7,"known":799}
+{"id":"M9-east-operator","cohort":9,"region":"east","job":"operator","positions":11,"known":799}
+{"id":"M9-east-placement","cohort":9,"region":"east","job":"placement","positions":15,"known":799}
+{"id":"M9-west-coach","cohort":9,"region":"west","job":"coach","positions":4,"known":799}
+{"id":"M9-west-operator","cohort":9,"region":"west","job":"operator","positions":8,"known":799}
+{"id":"M9-west-placement","cohort":9,"region":"west","job":"placement","positions":12,"known":799}
+{"id":"M9-central-coach","cohort":9,"region":"central","job":"coach","positions":4,"known":799}
+{"id":"M9-central-operator","cohort":9,"region":"central","job":"operator","positions":8,"known":799}
+{"id":"M9-central-placement","cohort":9,"region":"central","job":"placement","positions":12,"known":799}
