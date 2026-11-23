@@ -1,0 +1,5 @@
+id,region,program,state,min_size,seats,mentor,days,observed_n,valid_n,event_n,pre_n,unknown_n,projected_new,carryover_recent,carryover_all,candidate_lo,candidate_hi,unknown_candidates,supply_c9,supply_hist_min,supply_hist_max,action
+K1,east,coach,candidate,10,17,AZ,925|926,28,16,14,5,7,4,1,2,5,6,7,7,3,16,上下界均低于最低开班量，且与 K2 共用导师 AZ；本轮不买
+K2,west,placement,candidate,8,14,AZ,924|925,35,28,21,0,7,5,2,5,7,10,7,12,3,15,与 K1 共用导师 AZ，保 K2；下界差 1，需补 1 名随访或确认放宽
+K3,central,operator,accepted,9,12,GU,924|925,35,23,21,0,12,5,1,2,6,7,12,8,7,14,已承诺不可撤回；候选上下界仍缺 2-3，须补随访或同期合并，按最低 9 席执行、不扩量
+K4,east,placement,candidate,6,11,GU,925|926,35,28,21,0,7,5,2,5,7,10,7,15,4,16,候选达标，但与已承诺的 K3 同导师 GU 且 925 同日；改期或换导师后另行评估
